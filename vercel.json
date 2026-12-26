@@ -1,0 +1,24 @@
+{
+  "crons": [
+    {
+      "path": "/api/sync-costing?report=pm,bom",
+      "schedule": "20 * * * *"
+    },
+    {
+      "path": "/api/sync-costing?report=pf",
+      "schedule": "15 * * * *"
+    },
+    {
+      "path": "/api/sync-costing?report=bs",
+      "schedule": "40 * * * *"
+    },
+    {
+      "path": "/api/sync-costing?report=si",
+      "schedule": "25 * * * *"
+    },
+    {
+      "path": "/api/sync-costing?report=pm,bom,pf,si",
+      "schedule": "30 22 * * *"
+    }
+  ]
+}
